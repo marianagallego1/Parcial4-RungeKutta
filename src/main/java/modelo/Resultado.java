@@ -1,0 +1,20 @@
+package modelo;
+
+public class Resultado {
+
+    private double x;
+    private double y;
+
+    public Resultado(double x, double y) {
+        this.x = x;
+        this.y = y;
+    }
+
+    public double getX() {
+        return x;
+    }
+
+    public double getY() {
+        return y;
+    }
+}
